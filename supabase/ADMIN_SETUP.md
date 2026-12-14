@@ -5,7 +5,7 @@
    - `0002_security_entitlements.sql`
    - `0003_storage_favorites_channels.sql`
    - `0004_purchase_review.sql`
-   - `0005_admin_moderation.sql`
+   - `0005_admin_moderation.sql`\n   - `0006_admin_queue_access.sql`\n   - `0007_channel_background_storage.sql`\n   - `0008_referral_and_content_limits.sql`\n   - `0009_profile_avatars.sql`\n   - `0010_realtime_community.sql`\n   - `0011_security_hardening.sql`
 2. من Authentication → Users، افتح حساب المالك، واضبط **app_metadata** إلى:
    `{"role":"admin"}`
    لا تضع الدور في user_metadata؛ المستخدم يستطيع تعديل بياناته بنفسه.
