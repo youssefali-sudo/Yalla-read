@@ -1,5 +1,7 @@
 # Yalla Read
 
+
+<img width="735" height="903" alt="1000067381" src="https://github.com/user-attachments/assets/f1406a78-7aba-49b8-a240-a7dcade1dcc6" />
 منصة عربية للمكتبة الرقمية ومجتمع القراء والناشرين.
 
 ## ما يتضمنه المشروع
