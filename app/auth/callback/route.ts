@@ -24,7 +24,11 @@ export async function GET(request: NextRequest) {
       }
     );
     const { error } = await supabase.auth.exchangeCodeForSession(code);
-    if (!error) return NextResponse.redirect(`${origin}/`);
+    if (!error) {
+      const inviteCode = searchParams.get("ref");
+      if (inviteCode) await supabase.rpc("claim_yalla_invite", { invite_code_input: inviteCode });
+      return NextResponse.redirect(`${origin}/dashboard`);
+    }
   }
   return NextResponse.redirect(`${origin}/?auth=error`);
 }
