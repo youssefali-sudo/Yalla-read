@@ -12,6 +12,7 @@
    - `0009_profile_avatars.sql`
    - `0010_realtime_community.sql`
    - `0011_security_hardening.sql`
+   - `0012_user_presence.sql`
 2. من Authentication → Users، افتح حساب المالك، واضبط **app_metadata** إلى:
    `{"role":"admin"}`
    لا تضع الدور في user_metadata؛ المستخدم يستطيع تعديل بياناته بنفسه.
