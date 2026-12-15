@@ -3,3 +3,51 @@
 
 /* Oxford-inspired editorial footer and platform marks */
 .platforms{display:flex;flex-direction:column;gap:10px}.platforms>b{margin-bottom:3px}.platform-link{display:flex;align-items:center;gap:10px!important;text-align:right!important}.platform-link>span:last-child{display:flex;flex-direction:column;gap:3px}.platform-link strong{font-size:10px;color:#34465a}.platform-link small{font-size:8px;color:#928a7d}.platform-thumb{width:31px;height:31px;flex:0 0 31px;border-radius:8px;display:grid;place-items:center;font-family:Georgia,serif;font-size:13px;font-weight:700;color:#fff}.platform-thumb.emp-learn{background:#315b88}.platform-thumb.emp-ai{background:#263b50;font-family:Arial,sans-serif;font-size:9px}.platform-thumb.instagram{background:linear-gradient(135deg,#76506f,#b15f58);font-family:Arial,sans-serif;font-size:21px}.platform-thumb.youtube{background:#a73535;font-family:Arial,sans-serif;font-size:13px}.platform-link:hover strong{color:#7b3042}
+
+
+/* Yalla Read — Oxford-inspired editorial refresh */
+:root{--blue:#17365d;--navy:#102b4e;--ink:#253448;--muted:#6f7884;--line:#e6e2d9;--paper:#fbfaf6;--gold:#b79a5b}
+body{background:var(--paper);color:var(--ink)}
+.topline{background:#102b4e;color:#e9dfc7}
+header{max-width:1280px;background:rgba(251,250,246,.96);border-color:#e6e2d9}
+.brand{color:#102b4e}.brand b{color:#17365d}.brandicon{background:#102b4e;color:#f5f0e4;border-radius:2px}
+.nav a:hover,.nav button:hover{background:#eee9dc;color:#102b4e}
+.login,.primary{background:#17365d;border-radius:2px;box-shadow:none}
+.login:hover,.primary:hover{background:#254b78}
+.hero{max-width:1280px;min-height:520px;padding-top:55px;padding-bottom:55px}
+.heroart{height:420px;background:linear-gradient(90deg,rgba(10,28,48,.08),rgba(10,28,48,.02)),url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1400&q=85') center/cover;border:10px solid #fff;box-shadow:0 18px 45px #182a401c}
+.heroart:after{content:"THE WORLD IS A BOOK";position:absolute;bottom:18px;left:18px;background:#102b4e;color:#fff;padding:12px 18px;font:12px 'Playfair Display',serif;letter-spacing:2px}
+.orbit,.backbook,.frontbook,.float{display:none}
+.herotext h1{color:#102b4e;font-family:Georgia,serif;font-size:62px;font-weight:500;letter-spacing:-1px}
+.herotext h1 em{color:#9b7b3e}
+.eyebrow{color:#9b7b3e;letter-spacing:1px}
+.herotext>p,.sectionhead p,.community>div>p{color:#667386}
+.proof span{background:#e8e0cd;color:#17365d}
+.stats{background:#f0eee7;border-color:#e4dfd3}
+.stats b{color:#17365d}.stats span{color:#667386}
+.library{max-width:1280px}
+.sectionhead h2,.study h2,.community h2{color:#102b4e;font-family:Georgia,'Times New Roman',serif;font-weight:500}
+.searchbox{background:#fff;border-color:#dcd6c9;border-radius:2px}
+.searchbox small{background:#f0eee7;color:#17365d;border-radius:2px}
+.cats button{border-radius:2px;border-color:#ded9ce;color:#586779}
+.cats button.selected{background:#17365d;color:#fff;border-color:#17365d}
+.coverwrap{border-radius:2px;background:#efede6}
+.cover{border-radius:1px 5px 5px 1px}
+.bookinfo h3{color:#17365d}
+.bookinfo .save{border-radius:2px;background:#f0eee7}
+.study{background:#f0eee7;border:1px solid #e1dbcf;border-radius:2px}
+.studyicon{border-radius:2px;color:#17365d}
+.study>a{border-radius:2px;border-color:#d7cfbd;color:#17365d}
+.communitygrid article{border-radius:2px;background:#fff}
+footer{background:#102b4e;border-color:#102b4e;color:#f4f0e6}
+.footgrid>div>b,.footgrid>div:not(:first-child)>b{color:#f4f0e6}
+.footgrid a:not(.brand),.footgrid button{color:#c7cbd0}
+.footgrid p{color:#c7cbd0}
+.footgrid .brand{color:#fff}.footgrid .brand b{color:#d4bd83}.footgrid .brandicon{background:#f4f0e6;color:#17365d}
+.platform-link{border-color:#ffffff2b!important;background:#ffffff0b!important}
+.platform-thumb{border-radius:2px}
+.footbottom{border-color:#ffffff2b;color:#c7cbd0}
+.footbottom b{color:#fff}
+.overlay{background:#0b1b2dcc}
+.modal,.detail{border-radius:3px}
+@media(max-width:760px){.hero{padding-top:30px}.heroart{height:270px}.herotext h1{font-size:43px}.stats{gap:16px;flex-wrap:wrap}.stats div{min-width:40%}}
