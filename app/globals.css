@@ -51,3 +51,6 @@ footer{background:#102b4e;border-color:#102b4e;color:#f4f0e6}
 .overlay{background:#0b1b2dcc}
 .modal,.detail{border-radius:3px}
 @media(max-width:760px){.hero{padding-top:30px}.heroart{height:270px}.herotext h1{font-size:43px}.stats{gap:16px;flex-wrap:wrap}.stats div{min-width:40%}}
+
+.yalla-verified{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;color:#fff;background:#1877f2;border-radius:50%;width:18px;height:18px;margin-inline-start:5px;box-shadow:0 0 0 2px #fff}
+.yalla-verified--md{width:22px;height:22px}
